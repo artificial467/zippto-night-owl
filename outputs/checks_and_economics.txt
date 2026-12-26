@@ -1,0 +1,42 @@
+{'raw_rows': 340249, 'utc_rows': 102224, 'exact_dup': 1133, 'messy_city_rows': 102359, 'duplicates_removed': 3702, 'refund_dups': 123, 'dup_time_mismatch': 0, 'test_rows_removed': 900, 'refund_rows_clean': 10005, 'refund_orphans': 0, 'cancelled_clean': 8661, 'clean_delivered': 316981, 'min_ist': '2026-08-03 06:00:31', 'max_ist': '2026-11-22 23:59:33', 'night_before_launch': 0, 'night_in_non_night_store': 0, 'store_nights': 896, 'empty_store_nights': 0}
+Q 1 [{'delivered_orders': 316981}]
+Q 2 [{'city': 'Bengaluru', 'net_gmv': 32123772.0}, {'city': 'Mumbai', 'net_gmv': 29164027.0}, {'city': 'Gurugram', 'net_gmv': 17017373.0}, {'city': 'Hyderabad', 'net_gmv': 16815853.0}]
+Q 3 [{'night_share_pct': 16.89}]
+Q 4 [{'period': 'day', 'aov': 575.3}, {'period': 'night', 'aov': 475.08}]
+Q 5 [{'period': 'day', 'on_time_pct': 66.58}, {'period': 'night', 'on_time_pct': 80.31}]
+Q 6 [{'period': 'day', 'cm_per_order': 97.17}, {'period': 'night', 'cm_per_order': -21.52}]
+Q 7 [{'city': 'Hyderabad', 'night_cm_per_order': -52.14}, {'city': 'Gurugram', 'night_cm_per_order': -50.65}, {'city': 'Mumbai', 'night_cm_per_order': -9.41}, {'city': 'Bengaluru', 'night_cm_per_order': -1.77}]
+Q 8 [{'night_repeat_pct': 85.72, 'night_customers': 8968}]
+Q 9 [{'period': 'day', 'refund_rate_pct': 1.81}, {'period': 'night', 'refund_rate_pct': 2.719}]
+Q 10 [{'duplicate_rows_removed': 3702}]
+Q 11 [{'utc_rows': 102224}]
+Q 12 [{'g': 'control', 'users': 20902, 'night_orders_per_user': 0.6501, 'lift_pct': 0.0}, {'g': 'free_delivery', 'users': 21098, 'night_orders_per_user': 0.7467, 'lift_pct': 14.85}]
+                  0           1
+period          day       night
+n            144383       29343
+gmv      575.300771  475.075972
+disc      11.726497   10.840028
+net_rev   138.98634  113.709627
+fee            15.0   11.577719
+rider     34.812062        58.0
+vm        97.174278   48.709627
+ref       10.415234   12.916139
+        city  per_store_night         vm
+0  Bengaluru        44.955357  49.392679
+1   Gurugram        23.388393  47.684682
+2  Hyderabad        22.593750  49.654974
+3     Mumbai        40.058036  48.008294
+   hr      n    vm
+0   0  12281  48.9
+1   1   8796  48.2
+2   2   5303  48.9
+3   3   2963  49.2
+        week     n         vm     c
+0 2026-09-28  3946  46.323517  3191
+1 2026-10-05  3766  49.307715  3128
+2 2026-10-12  3791  48.530980  3099
+3 2026-10-19  3560  48.537143  2989
+4 2026-10-26  3538  49.087265  2961
+5 2026-11-02  3637  49.424437  3031
+6 2026-11-09  3567  48.617993  2932
+7 2026-11-16  3538  50.079181  2959

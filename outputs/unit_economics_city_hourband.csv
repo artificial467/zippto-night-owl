@@ -1,0 +1,21 @@
+city,hour_band,orders,aov,margin_per_order
+Bengaluru,00-04 Night,10070,477.3,-1.8
+Bengaluru,04-11 Morning,7296,575.3,98.1
+Bengaluru,11-17 Afternoon,16153,580.1,99.0
+Bengaluru,17-22 Evening,20273,570.5,97.0
+Bengaluru,22-24 Late,4957,570.4,88.9
+Gurugram,00-04 Night,5239,471.4,-50.7
+Gurugram,04-11 Morning,3854,573.4,97.6
+Gurugram,11-17 Afternoon,8680,581.8,99.3
+Gurugram,17-22 Evening,10625,575.9,98.0
+Gurugram,22-24 Late,2611,575.9,90.3
+Hyderabad,00-04 Night,5061,478.2,-52.1
+Hyderabad,04-11 Morning,3945,571.1,97.0
+Hyderabad,11-17 Afternoon,8613,574.4,97.9
+Hyderabad,17-22 Evening,10467,575.8,98.0
+Hyderabad,22-24 Late,2556,581.6,91.4
+Mumbai,00-04 Night,8973,472.9,-9.4
+Mumbai,04-11 Morning,6687,573.9,97.6
+Mumbai,11-17 Afternoon,14752,576.2,98.2
+Mumbai,17-22 Evening,18382,574.1,97.7
+Mumbai,22-24 Late,4532,577.3,90.4
