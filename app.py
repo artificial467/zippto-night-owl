@@ -1,4 +1,5 @@
 import pandas as pd, streamlit as st
+import plotly.express as px
 st.set_page_config(page_title='Zippto Night Owl', layout='wide')
 
 @st.cache_data
@@ -29,6 +30,18 @@ def table(by): return pd.DataFrame([{by: key, **kpis(g)} for key, g in d.groupby
 a, b = st.columns(2)
 a.subheader('By week'); a.line_chart(table('week')[metric])
 b.subheader('By hour'); b.bar_chart(table('hour')[metric])
+
+night = d[d.hour < 4]
+st.subheader('Where is money lost?')
+heat = d.pivot_table(index='city', columns='hour', values='margin', aggfunc='mean', observed=True)
+heat.columns = heat.columns.astype(str)
+st.plotly_chart(px.imshow(heat.round(0), text_auto=True, aspect='auto', color_continuous_scale='RdYlGn', color_continuous_midpoint=0, title='Margin per order (₹) by city and hour'))
+
+if not night.empty:
+    st.subheader('Does free delivery last?')
+    w = night.groupby(['week', 'experiment_group'], observed=True).size().reset_index(name='night_orders')
+    w['week'] = w.week.astype(str)
+    st.plotly_chart(px.line(w, x='week', y='night_orders', color='experiment_group', markers=True, title='Night orders per week: free delivery vs control'))
 
 st.subheader('Drill down: city → store → hour')
 city = st.selectbox('City', ['All'] + sorted(d.city.astype(str).unique()))
